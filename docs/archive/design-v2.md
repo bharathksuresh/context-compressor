@@ -1,3 +1,8 @@
+> **⚠️ ARCHIVED / SUPERSEDED.** This is the earlier product-oriented design (proxy, Docker, AST code
+> path, ModernBERT fine-tuning, prompt-cache accounting). The current learning-focused project
+> deliberately cut most of it — see [`../DESIGN.md`](../DESIGN.md) §"What we cut and why". Kept for
+> reference and as the backlog *if* this is ever productionized.
+
 # Context Compressor — Design & Build Plan (v2)
 
 A transparent middleware layer between an application and the Anthropic API. It selects the high-value parts of the request context, prunes the rest, and forwards a smaller request to Claude. The amount of pruning is controlled by a single dial that targets **answer-quality retention**, not a fixed token count.
